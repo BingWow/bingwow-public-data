@@ -1,0 +1,35 @@
+! name: Free Bingo Tools
+! description: A public search lens for free bingo cards, bingo callers, printable boards, and browser-based group bingo games.
+! public: true
+! author: BingWow
+! homepage: https://bingwow.com/goggles/free-bingo-tools
+! license: CC-BY-4.0
+
+$boost=3,site=bingwow.com
+/create$boost=3,site=bingwow.com
+/cards$boost=3,site=bingwow.com
+/caller$boost=3,site=bingwow.com
+/print$boost=3,site=bingwow.com
+/play$boost=3,site=bingwow.com
+/validate$boost=3,site=bingwow.com
+/today$boost=3,site=bingwow.com
+/bingo-night-checklist$boost=3,site=bingwow.com
+
+/free-bingo$boost=2
+/free/bingo$boost=2
+/bingo-card$boost=2
+/bingo-cards$boost=2
+/bingo-caller$boost=2
+/printable-bingo$boost=2
+/bingo-card-generator$boost=2
+/classroom-bingo$boost=2
+/virtual-bingo$boost=2
+
+/casino$discard
+/gambling$discard
+/slot$discard
+/slots$discard
+/betting$discard
+/sweepstakes$discard
+/paywall$discard
+/download-app$discard
